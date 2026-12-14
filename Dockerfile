@@ -1,4 +1,4 @@
-FROM curlimages/curl:8.23.0 AS download
+FROM curlimages/curl:8.24.0 AS download
 ARG OTEL_AGENT_VERSION="2.33.0"
 RUN curl --silent --fail -L "https://github.com/open-telemetry/opentelemetry-java-instrumentation/releases/download/v${OTEL_AGENT_VERSION}/opentelemetry-javaagent.jar" \
     -o "$HOME/opentelemetry-javaagent.jar"
